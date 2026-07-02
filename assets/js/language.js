@@ -2,7 +2,7 @@
 const translations = {
   "Home": "முகப்பு", 
   "About Us": "எங்களை பற்றி", 
-  "Our Services": "எங்கள் சேவைகள்", 
+  "Our Services": "சேவைகள்", 
   "Contact Us": "தொடர்புக்கு", 
   "Login": "உள்நுழை", 
   "We are Weaver Leaders": "நாம் நெசவாளர் தலைவர்கள்",
