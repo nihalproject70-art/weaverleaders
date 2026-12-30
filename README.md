@@ -22,6 +22,7 @@
 | Backend | Firebase (Cloud Firestore) |
 | Authentication | Firebase Authentication |
 | Hosting | Vercel |
+| Domain | GoDaddy |
 
 ## 🔄 How It Works
 
@@ -54,6 +55,14 @@ cd <repository-name>
 3. For a plain HTML, CSS and JS site, choose the **Other** preset with no build command.
 4. Deploy.
 5. In Firebase, add your Vercel domain under **Authentication → Settings → Authorized domains**.
+
+## 🔗 Custom Domain (GoDaddy)
+
+1. In Vercel, open **Settings → Domains** and add the domain, both with and without `www`.
+2. In GoDaddy, open the domain's **DNS** settings.
+3. Add an `A` record for `@` and a `CNAME` record for `www`, using the values Vercel shows.
+4. Remove old or conflicting records for `@` and `www`, and keep the email (`MX`, `TXT`) records.
+5. In Firebase, add both domains under **Authentication → Settings → Authorized domains**.
 
 ## 🔐 Security
 
